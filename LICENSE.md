@@ -1,19 +1,16 @@
-Lisans Bildirimi
-[EKEPC™] © [2026] [EKELAB] tarafından oluşturulmuştur ve Creative Commons Atıf-GayriTicari 4.0 Uluslararası Lisansı (CC BY-NC 4.0) kapsamında lisanslanmıştır.
+Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
 
-Bu lisans kapsamında şunları yapabilirsiniz:
+Copyright (c) [2026] [EKELAB]
 
-• Paylaş  — materyali herhangi bir ortam veya formatta kopyalayabilir ve yeniden dağıtabilirsiniz.
+This work is licensed under the Creative Commons Attribution-NonCommercial 4.0 International License.
 
-• Uyarla  — materyali karıştırabilir, aktarabilir ve üzerine yeni eserler inşa edebilirsiniz.
+You are free to:
+- Share: copy and redistribute the material in any medium or format.
+- Adapt: remix, transform, and build upon the material.
 
-Lisans şartlarına uyduğunuz sürece, lisans veren bu özgürlükleri iptal edemez.
-Aşağıdaki şartlar altında:
+Under the following terms:
+- Attribution: You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
+- NonCommercial: You may not use the material for commercial purposes.
+- No additional restrictions: You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.
 
-• Atıf  — Uygun referans vermeli, lisansa bağlantı sağlamalı ve değişiklik yapıldıysa bunu belirtmelisiniz. Bunu uygun bir şekilde yapabilirsiniz, ancak bu lisans verenin size veya kullanımınıza onay verdiği anlamına gelmez.
-
-• GayriTicari  — Materyali ticari amaçlarla kullanamazsınız.
-
-• Ek sınırlamalar yoktur  — Lisansın izin verdiği işlemleri başkalarının yapmasını yasal olarak kısıtlayacak yasal koşullar veya teknolojik önlemler uygulayamazsınız.
-
-Lisansın tam yasal metnine şu adresten ulaşabilirsiniz: creativecommons.org
+Full legal text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
