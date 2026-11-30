@@ -2,6 +2,7 @@ Lisans Bildirimi
 [EKEPC™] © [2026] [EKELAB] tarafından oluşturulmuştur ve Creative Commons Atıf-GayriTicari 4.0 Uluslararası Lisansı (CC BY-NC 4.0) kapsamında lisanslanmıştır.
 
 Bu lisans kapsamında şunları yapabilirsiniz:
+
 • Paylaş  — materyali herhangi bir ortam veya formatta kopyalayabilir ve yeniden dağıtabilirsiniz.
 
 • Uyarla  — materyali karıştırabilir, aktarabilir ve üzerine yeni eserler inşa edebilirsiniz.
